@@ -12,7 +12,7 @@ interface FolderImage {
   preview: string;
   title:   string;
   desc:    string;
-}
+}      
 
 export default function UserUploadForm() {
   const router = useRouter();
