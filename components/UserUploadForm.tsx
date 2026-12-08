@@ -6,7 +6,7 @@ import { TEMPLATE_CATEGORIES } from "@/lib/templateCategories";
 
 type UploadType = "brand" | "template";
 type UploadTab  = "file" | "folder";
-
+  
 interface FolderImage {
   file:    File;
   preview: string;
