@@ -9,9 +9,9 @@ type UploadTab  = "file" | "folder";
   
 interface FolderImage {
   file:    File;
-  preview: string;
+  preview: string
   title:   string;
-  desc:    string;
+  desc:    string;                                   
 }      
 
 export default function UserUploadForm() {
